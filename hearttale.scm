@@ -143,7 +143,8 @@
 (define (main-menu-scene-create)
   (let ((main-menu-scene (scene-create "main-menu"))
         (start-text "-- PRESS A TO START --")
-        (start-text-colors (list 13 14 15 14)))
+        (start-text-colors (list 13 14 15 14))
+        (buttons '("START", "SETTINGS", "CREDITS")))
       (append-field! 'on-load (lambda (self) ()) main-menu-scene)
       (append-field! 'on-tick (lambda (self)
                                (t80::spr 304 0 20 -1 2 0 0 16 2) ;; logo
